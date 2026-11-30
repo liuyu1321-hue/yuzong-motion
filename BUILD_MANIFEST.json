@@ -1,0 +1,41 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "2e751a501708c9e1e33b14e49923448f6f76245f67001a9308ed30a5d8ec30c9",
+    "references/capabilities/audio.md": "8ae5c5d7d91d8e7a3594cb5173e29aadca64d199d271c09e6e9a7c5099d42183",
+    "references/capabilities/composition.md": "0d9a601ced0a1bc17d860ccbdef995800d47df7a01431a994813d4385798d84f",
+    "references/capabilities/delivery.md": "a90c33cf6eb46ff3f124661b223475bf37c7807ee3181803bb324eff88c5a31f",
+    "references/capabilities/direction.md": "f47cff9f76b42af7bd1d91ceec847bb8f76794456f175d8e8d39c019aea33bb2",
+    "references/capabilities/revision.md": "edb30d9b09ac2916b3e0518ad8267e7c6318813ff2a28c7b971e6e2fd4849659",
+    "references/capabilities/treatment.md": "c4a7bb85facd640af840f945c2829dac71a026db0d0014f0fd876a372fe8a7c4",
+    "references/capability-index.md": "23c240615f854288e8b354da3fc282744a06e57002eaaa393647946f4101f3d3",
+    "references/cheatsheet.md": "3fc2ecee50633c04b5f4929aed6c1faaacaf42e11ede4cc40a69c596023f7373",
+    "references/glossary.md": "d06790ac9b34f71e0a4f3501bbdf9afc4ac3c2c34daef571e9ca508baa14b637",
+    "references/overview.md": "dc36ddb7d80ac53cc79f66a69fbb7d4d3fd639e452f98349a2a3e691750e3df5",
+    "resources/LICENSE-upstream.txt": "b8fa8ecfc57cf8339ecdab05e62e811a5d00d1e1f9373ff1de64cc9f261e2d3e",
+    "resources/runtime.md": "3e1c22f5c135a125c2435fafdb677c6cc95ff5e3b51e86b373a1d160056bee40",
+    "resources/test-prompts.json": "10c71aaca562d6bf2df72605270796ec4f72982a40134e84567d8ca7ee67b399",
+    "resources/test-results.md": "f5260d368b4bf9c5c88bdd45be6c9a5b18ff2c5c3b1854a6900223fe54e59b40",
+    "resources/treatment-template.md": "954c25854be1f7ed533357fb93a5b7f66838f8bc5fe45220e5b8e89984e52a9e"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.yuzong-motion",
+  "bundle_sha256": "76fc46872741d485f88f1bf6f35906c69667dcb20f5149dc7edd80292ea4991a",
+  "variant": "single",
+  "run_id": "run-20261130-205639-7b83c3",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 2,
+    "promoted_count": 0,
+    "capability_count": 6,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

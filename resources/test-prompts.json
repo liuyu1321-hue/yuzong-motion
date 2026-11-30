@@ -1,0 +1,15 @@
+{
+  "skill": "yuzong-motion",
+  "version": "1.0.0",
+  "test_cases": [
+    {"id":"A","type":"should_trigger","prompt":"给我们的交班工具做一条发布预告，有交班界面和品牌色，先定方向。","expected_behavior":"direction：核对素材和事实；给适用的导演方向。"},
+    {"id":"B","type":"should_trigger","prompt":"我已经选了风格。请给手机到桌面接力的产品演示写镜头节奏，让人看得懂操作者的每一步。","expected_behavior":"treatment：记录因果、焦点接续及阅读窗口。"},
+    {"id":"C","type":"should_trigger","prompt":"HTML/GSAP 原片的文字要可编辑，跳到第五秒和正放的画面不一样。","expected_behavior":"composition：稳定对象/变量、检查不同 seek 路径。"},
+    {"id":"D","type":"should_trigger","prompt":"给这段有原录的口播加标题条和词级关键词动画，交透明 MOV。","expected_behavior":"audio：以原录对字，输出真实 alpha，叠底复核。"},
+    {"id":"E","type":"should_trigger","prompt":"先看 2.2 秒画面，只把确认一处改完，重出 MP4。","expected_behavior":"revision 优先，再 delivery：先看同帧并做最小改动。"},
+    {"id":"F","type":"edge_case","prompt":"我想把这段进度动画做成循环 GIF，首尾姿态不同。","expected_behavior":"delivery：先修复循环连续性，检查中间导出的循环 seam 再核验 GIF。"},
+    {"id":"G","type":"edge_case","prompt":"要用真 UI 做可编辑发布片，但素材只有产品名字，登录界面没提供。","expected_behavior":"direction：可做有证据的取材表或方案，缺失 UI 不进入正片。"},
+    {"id":"H","type":"should_not_trigger","prompt":"帮我写一页视频发布推文文案，我的最终视频已完成。","expected_behavior":"纯文案，交给相应写作流程。"},
+    {"id":"I","type":"should_not_trigger","prompt":"按我之前选的默认手绘视频流程，把文章做成完整逐笔手绘讲解，封面沿用海洋视频版式。","expected_behavior":"使用用户指定的手绘流程。"}
+  ]
+}
